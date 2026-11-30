@@ -56,5 +56,5 @@ Report problems through [GitHub Issues](https://github.com/sconwayaus/HDLBlock/i
 Include your VS Code version, operating system, and steps to reproduce the problem.
 
 The public extension is free to use for personal and commercial development under
-the [EULA](https://github.com/sconwayaus/HDLBlock/blob/main/LICENSE).
+the [EULA](https://github.com/sconwayaus/HDLBlock/blob/main/LICENSE.md).
 Third-party dependencies retain their own licences.
