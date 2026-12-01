@@ -4,6 +4,8 @@ Draw block diagrams in VS Code and keep them as readable Unicode text in your so
 The graphical editor opens beside your code; edits update the diagram text automatically.
 Export SVG or PNG images for documentation and presentations.
 
+![Drawing, connecting and labelling boxes, then moving a box with its connection following](docs/images/getting-started.gif)
+
 Add boxes, arrows and labels, then move or resize shapes with their connections attached.
 Diagrams stay in your source, ready to review and version alongside your code.
 
@@ -35,8 +37,6 @@ Export the same diagram as an SVG with smooth outlines and text that stays sharp
   choose **Documentation... → Insert Block Diagram**. The editor opens beside your source.
 - Drag with **Box** and **Arrow** to draw; use **Text** for labels and **Select** to move or resize.
   Changes update the source automatically. Save the file as usual.
-
-  ![Drawing, connecting and labelling boxes, then moving a box with its connection following](docs/images/getting-started.gif)
 
 - To reopen a diagram, click **Edit diagram** above its `@hdlblock-begin` marker.
 
